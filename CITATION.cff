@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Attention-based hierarchical graph autoencoder for dose-specific single-cell resistance dynamics"
+authors:
+  - family-names: Satyal
+    given-names: Sachit
+  - family-names: Long
+    given-names: Teng
+  - family-names: Gao
+    given-names: Jean
+repository-code: "https://github.com/sachitsatyal/Dose-Trajectory"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Attention-based hierarchical graph autoencoder for dose-specific single-cell resistance dynamics"
+  authors:
+    - family-names: Satyal
+      given-names: Sachit
+    - family-names: Long
+      given-names: Teng
+    - family-names: Gao
+      given-names: Jean
+  journal: "BMC Bioinformatics"
+  year: 2026
+  doi: "10.1186/s12859-026-06564-3"

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Unpacked archives (keep only the .tar.gz files in git)
+Graph_Results/
+DoseTrajectory/Graph_Results/
+DoseTrajectory/DEG_Results/DEGandPathway/
