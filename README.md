@@ -12,6 +12,8 @@ Most models of drug response treat each dose as a separate category, which limit
 
 How it works: one graph per dose links pathways, genes and cells; an LSTM learns how the response changes from one dose to the next; and multi-head attention reconstructs all three levels, so the attention weights show which pathways and genes drive the response.
 
+**Built with:** Python, PyTorch, PyTorch Geometric (NNConv, multi-head attention), LSTM dose encoding, pandas, NumPy, SciPy, scikit-learn, GSEApy, NetworkX, UMAP, seaborn, Jupyter; tuned with Optuna; trained on an NVIDIA H100 GPU.
+
 This is the code as used for the paper: Jupyter notebooks run in order, not a packaged library. For a tested, installable tool built on this work, see [PARPi Resistance](https://github.com/sachitsatyal/parpi-resistance) ([live demo](https://huggingface.co/spaces/sawcheet/parpi-resistance-app)).
 
 ## Results reported in the paper
