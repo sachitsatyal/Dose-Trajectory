@@ -4,7 +4,13 @@ Research code for the paper published in *BMC Bioinformatics* (2026):
 
 > Satyal S., Long T., Gao J. **Attention-based hierarchical graph autoencoder for dose-specific single-cell resistance dynamics.** *BMC Bioinformatics*, 2026. [doi:10.1186/s12859-026-06564-3](https://doi.org/10.1186/s12859-026-06564-3)
 
-The model learns how ovarian cancer cells change their transcriptional programs as the dose of the PARP inhibitor olaparib rises. It builds one graph per dose that links pathways, genes and cells, encodes the dose sequence with an LSTM, and reconstructs all three levels with multi-head attention, so the attention weights show which pathways and genes drive the response.
+Most models of drug response treat each dose as a separate category, which limits what they can say about doses between or beyond the ones they were trained on. This model treats dose as a continuous path. Trained on single-cell data from ovarian cancer cells exposed to rising doses of the PARP inhibitor olaparib, it:
+
+- **predicted the response at a higher dose it never saw** (cosine similarity 0.98),
+- **beat CPA**, a widely used perturbation model, at reconstructing held-out cells (Pearson r 0.68 vs 0.61),
+- **revealed a sharp shift in cell state between doses T40 and T80** that persists even when resistance labels are removed from its inputs.
+
+How it works: one graph per dose links pathways, genes and cells; an LSTM learns how the response changes from one dose to the next; and multi-head attention reconstructs all three levels, so the attention weights show which pathways and genes drive the response.
 
 This is the code as used for the paper: Jupyter notebooks run in order, not a packaged library. For a tested, installable tool built on this work, see [PARPi Resistance](https://github.com/sachitsatyal/parpi-resistance) ([live demo](https://huggingface.co/spaces/sawcheet/parpi-resistance-app)).
 
